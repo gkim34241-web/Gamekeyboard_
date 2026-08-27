@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AutoSprint Overlay</string>
+    <string name="accessibility_service_description">
+        Позволяет оверлею отправлять двойной тап (эмуляцию спринта) в область экрана игры.
+        Сервис НЕ читает содержимое экрана и НЕ имеет доступа к вводу других приложений —
+        он только рисует свою кнопку и генерирует собственные жесты.
+    </string>
+</resources>
