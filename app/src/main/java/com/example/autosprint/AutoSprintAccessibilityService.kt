@@ -142,14 +142,12 @@ class AutoSprintAccessibilityService : AccessibilityService() {
                 previous.continueStroke(
                     path,
                     0L,
-                    if (entry.stopping) RELEASE_SEGMENT_MS else HOLD_SEGMENT_MS,
-                    willContinue = !entry.stopping
+                    if (entry.stopping) RELEASE_SEGMENT_MS else HOLD_SEGMENT_MS
                 )
             } ?: GestureDescription.StrokeDescription(
                 path,
                 0L,
-                if (entry.stopping) RELEASE_SEGMENT_MS else HOLD_SEGMENT_MS,
-                willContinue = !entry.stopping
+                if (entry.stopping) RELEASE_SEGMENT_MS else HOLD_SEGMENT_MS
             )
 
             entry.lastStroke = stroke
